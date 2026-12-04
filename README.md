@@ -15,7 +15,7 @@
 
 ```bash
 # Projeyi klonlayın
-git clone [https://github.com/KULLANICI_ADIN/EndInventory.git](https://github.com/KULLANICI_ADIN/EndInventory.git)
+git clone [https://github.com/mrasidbudak/EndInventory.git](https://github.com/mrasidbudak/EndInventory.git)
 cd EndInventory
 
 # Derleyin ve çalıştırın (Java 17+ gerektirir)
